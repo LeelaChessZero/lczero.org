@@ -16,6 +16,9 @@ Popular GUIs are:
 * [Chessbase](https://chessbase.com/) (paid).
 * [jose](https://peteschaefer.github.io/jose) (free, has Lc0 specific features)
 * [En Croissant](https://encroissant.org/) (free, open source, works on Windows, Linux and Mac.)
+* [ProChess](https://www.prochessapp.com/) (native macOS app for Apple silicon, Lc0 included with a paid subscription, no manual engine setup required).
+
+If you are using ProChess, you can skip the remaining setup steps, as both Lc0 and its neural network are bundled with the application.
 
 #### 2. Download Lc0
 
