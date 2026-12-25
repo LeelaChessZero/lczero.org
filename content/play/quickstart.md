@@ -16,6 +16,7 @@ Popular GUIs are:
 * [Chessbase](https://chessbase.com/) (paid).
 * [jose](https://peteschaefer.github.io/jose) (free, has Lc0 specific features)
 * [En Croissant](https://encroissant.org/) (free, open source, works on Windows, Linux and Mac.)
+* [ProChess](https://www.prochessapp.com/) (paid subscription, macOS on Apple silicon, bundles Lc0)
 
 #### 2. Download Lc0
 
